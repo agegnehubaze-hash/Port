@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html> 
+< head>
+<title> page title</title>
+</head>
+<body>
+<h1>my name is bazezew</h1>
+<p>thi is paragraph.</p>
+</body>
+<\html>
